@@ -1,0 +1,22 @@
+Task 1 – Steps Completed
+
+1. Created a local project folder named omcare-data-platform.
+2. Initialized the folder as a Git repository using git init.
+3. Created the required project structure:
+
+   * ingestion/
+   * processing/
+   * serving/
+   * tests/
+   * config/
+   * docs/
+   * README.md
+4. Added a one-line placeholder file inside each folder.
+5. Created a new feature branch named feature/raghul-setup.
+6. Staged all the project files using git add ..
+7. Committed the changes using the conventional commit message:
+   feat: initial repo structure
+8. Created a new GitHub repository named omcare-data-platform.
+9. Connected the local repository to the GitHub repository using git remote add origin.
+10. Pushed the feature branch to GitHub using git push -u origin feature/raghul-setup.
+11. Prepared the next Git workflow by documenting the Pull Request, Code Review, Merge, and Deploy process.
